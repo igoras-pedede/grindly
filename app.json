@@ -37,6 +37,17 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "d6046da8-c19b-4d92-95b1-6775646f3242"
+      }
+    },
+    "owner": "igorass-team"
   }
 }
